@@ -275,7 +275,7 @@ module Faraday
 
         unless stub
           raise Stubs::NotFound, "no stubbed request for #{env[:method]} " \
-                                 "#{env[:url]} #{env[:body]} #{env[:headers]}"
+                                 "#{env[:url]} #{env[:body]}"
         end
 
         block_arity = stub.block.arity
